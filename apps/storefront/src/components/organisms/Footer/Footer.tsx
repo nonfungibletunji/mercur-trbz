@@ -6,7 +6,7 @@ export function Footer() {
     <footer className="bg-primary container" data-testid="footer">
       <div className="grid grid-cols-1 lg:grid-cols-3">
         <div className="p-6 border rounded-sm" data-testid="footer-customer-services">
-          <h2 className="heading-sm text-primary mb-3 uppercase">
+          <h2 className="heading-sm text-primary mb-3 lowercase">
             Customer services
           </h2>
           <nav className="space-y-3" aria-label="Customer services navigation">
@@ -40,7 +40,7 @@ export function Footer() {
         </div>
 
         <div className="p-6 border rounded-sm" data-testid="footer-connect">
-          <h2 className="heading-sm text-primary mb-3 uppercase">connect</h2>
+          <h2 className="heading-sm text-primary mb-3 lowercase">lets connect</h2>
           <nav className="space-y-3" aria-label="Social media navigation">
             {footerLinks.connect.map(({ label, path }) => (
               <a
